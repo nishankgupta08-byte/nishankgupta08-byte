@@ -45,7 +45,7 @@
       "widgetId": "surveillance-feeds",
       "name": "Surveillance-feeds Widget",
       "position": {
-        "x": 0,
+        "x": 10,
         "y": 849
       },
       "size": {
@@ -96,7 +96,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1796324396790_dr4fo",
-    "updatedAt": "2026-12-03T18:59:59.752Z"
+    "revision": "rev_1796324441083_d2j7x",
+    "updatedAt": "2026-12-03T19:00:44.642Z"
   }
 }
